@@ -1,36 +1,24 @@
-# As If I Keep Secrets
+# Permanently Out of Stock
 
 [![make.fun bounty](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054.svg)](https://make.fun/bounty/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
 [![rank](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/qingwaUU/just-checking-pudding-1651-dec17/rank.svg)](https://make.fun/bounty/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
 [![reward](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/qingwaUU/just-checking-pudding-1651-dec17/reward.svg)](https://make.fun/bounty/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
 
-> Fourth opening at 2 AM: he ate the container labeled 'Dad's lunch' and put the empty back, as if I keep secrets.
+> Fourth visit at 2 AM, so I've added self-control to the grocery list — the app says it's permanently out of stock.
 
 ## Why it works
 
-Most fridge jokes are about the staring: the fourth opening, the
-cold light, the hope that new food has appeared. This one is
-about what happens when the staring works. The fridge is not
-reporting a snack — it is reporting a cover-up, to the family
-group chat, where the victim is also a member.
-
-The crime has two acts. First, he ate the container labeled
-"Dad's lunch": not anonymous leftovers, but a packed lunch with
-a name on it. A label turns snacking into theft, and Dad will
-read this message over a lunch he no longer has. Second, he put
-the empty container back, so the shelf still looks innocent —
-the classic move of storing the evidence inside the witness.
-
-That makes the fridge an accomplice, and it declines the job.
-The final clause, "as if I keep secrets", is saved for the last
-beat: the returned container was never tidiness, it was an
-attempt to recruit the appliance into silence, and the
-appliance has just posted the whole thing to the family.
-
-The premise comes first, the way a chat message would — fourth
-opening, 2 AM — with no staging. No cheese, no night-light, no
-raccoon, no slot machine. Just a labeled lunch, an empty
-container back on the shelf, and a smart fridge that snitches.
+The setup is instantly recognisable: nobody opens the fridge a fourth
+time at 2 AM because they expect new food to have appeared. The smart
+fridge turns that private shame into data, counting the visits and
+managing the grocery list like a household assistant. The narrator
+tries to spin the moment as self-improvement by adding self-control
+to the list, as if willpower were just another item to restock. The
+app's reply undercuts that optimism with deadpan retail finality —
+this is not a temporary shortage, it is permanent. Keeping the
+punchline for the very end lets the last four words do all the judging.
+It also leaves the narrator with no comeback: you cannot argue with an
+inventory system, and everyone in the family group chat has seen it.
 
 ## How to run
 
@@ -39,15 +27,11 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-Running `main.py` validates that the entry is a single line of
-at most 180 characters ending with a period, writes it (with a
-trailing newline) to `entry.txt` inside `MAKEFUN_OUTPUT_DIR`
-(default `/output`, with a local `output/` fallback if that
-directory is unwritable), and prints it to standard output. It
-uses only the Python standard library, so there is nothing to
-install, and the script is deterministic and safe to run
-repeatedly.
+Python standard library only; no dependencies to install. The script
+validates the entry and writes it, with a trailing newline, to
+`entry.txt` inside the `MAKEFUN_OUTPUT_DIR` directory (default
+`/output`), falling back to a local `output/` folder if needed.
 
 ## License
 
-MIT
+MIT — see [LICENSE](LICENSE).
